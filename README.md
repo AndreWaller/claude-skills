@@ -2,6 +2,19 @@
 
 Repositório pessoal de skills do Claude.
 
+## Como usar
+
+O repositório é um marketplace de plugins do Claude Code. Para adicionar, rode uma vez no Claude Code:
+
+```
+/plugin marketplace add AndreWaller/claude-skills
+/plugin install skills@andrewaller
+```
+
+As skills ficam com o prefixo do plugin (por exemplo, `/skills:founder-board`). Toda skill nova em `skills/` entra no plugin sem mexer no manifesto. Para receber o que foi mergeado no `main`, rode `/plugin marketplace update andrewaller`.
+
+Isso vale só para o Claude Code. No chat do claude.ai as skills ainda precisam ser enviadas por upload.
+
 ## Skills
 
 | Skill | Origem | Versão | Licença |

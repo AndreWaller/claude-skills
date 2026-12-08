@@ -1,0 +1,10 @@
+{
+  "name": "skills",
+  "description": "Todas as skills da pasta skills/ deste repositório.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AndreWaller"
+  },
+  "homepage": "https://github.com/AndreWaller/claude-skills",
+  "repository": "https://github.com/AndreWaller/claude-skills"
+}
