@@ -2,6 +2,14 @@
 
 Repositório pessoal de skills do Claude.
 
+## Skills
+
+| Skill | Origem | Versão | Licença |
+|---|---|---|---|
+| [humanizer](skills/humanizer/SKILL.md) | [blader/humanizer](https://github.com/blader/humanizer), commit `a32f244` | 4.0.0 | MIT |
+
+Skills de terceiros são cópias fixas: não atualizam sozinhas. Para atualizar, copie de novo o `SKILL.md` do repositório de origem e ajuste a linha acima.
+
 ## Estrutura
 
 ```
