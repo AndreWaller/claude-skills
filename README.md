@@ -8,6 +8,19 @@ Repositório pessoal de skills do Claude.
 |---|---|---|---|
 | [humanizer](skills/humanizer/SKILL.md) | [blader/humanizer](https://github.com/blader/humanizer), commit `a32f244` | 4.0.0 | MIT |
 | [humanizer-pt](skills/humanizer-pt/SKILL.md) | Adaptação para o português da humanizer 4.0.0 | 1.0.0 | MIT |
+| [founder-board](skills/founder-board/SKILL.md) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill), commit `fd9385b` | 1.0.0 | MIT |
+| [founder-competitors](skills/founder-competitors/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-consumer](skills/founder-consumer/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-pricing](skills/founder-pricing/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-offer](skills/founder-offer/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-cfo](skills/founder-cfo/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-marketing](skills/founder-marketing/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-brand](skills/founder-brand/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-ops](skills/founder-ops/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-launch](skills/founder-launch/SKILL.md) | idem | 1.0.0 | MIT |
+| [founder-plan](skills/founder-plan/SKILL.md) | idem | 1.0.0 | MIT |
+
+As skills `founder-*` formam um pacote: cada uma lê o que as outras gravam em `founder/` no projeto, e `founder-plan` e `founder-pricing` chamam scripts das pastas irmãs (`../founder-cfo/`). Mantenha as onze juntas. Os scripts Python usam só a biblioteca padrão (Python 3.8+). Os testes do repositório de origem não foram copiados.
 
 Skills de terceiros são cópias fixas: não atualizam sozinhas. Para atualizar, copie de novo o `SKILL.md` do repositório de origem e ajuste a linha acima.
 
