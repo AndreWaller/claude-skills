@@ -7,6 +7,7 @@ Repositório pessoal de skills do Claude.
 | Skill | Origem | Versão | Licença |
 |---|---|---|---|
 | [humanizer](skills/humanizer/SKILL.md) | [blader/humanizer](https://github.com/blader/humanizer), commit `a32f244` | 4.0.0 | MIT |
+| [humanizer-pt](skills/humanizer-pt/SKILL.md) | Adaptação para o português da humanizer 4.0.0 | 1.0.0 | MIT |
 
 Skills de terceiros são cópias fixas: não atualizam sozinhas. Para atualizar, copie de novo o `SKILL.md` do repositório de origem e ajuste a linha acima.
 
@@ -68,4 +69,4 @@ Compacte a pasta da skill em `.zip` e envie em Configurações → Capabilities 
 2. Commit e push.
 3. Rode novamente a instalação (ou use os links simbólicos).
 
-`skills/exemplo/` serve de modelo e pode ser apagada.
+Use `skills/humanizer-pt/SKILL.md` como modelo de formato.
