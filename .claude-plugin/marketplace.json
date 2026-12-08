@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "andrewaller",
+  "description": "Skills pessoais do Claude",
+  "owner": {
+    "name": "AndreWaller"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "description": "Todas as skills da pasta skills/ deste repositório.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/AndreWaller/claude-skills"
+    }
+  ]
+}
