@@ -1,1 +1,63 @@
 # claude-skills
+
+Repositório pessoal de skills do Claude.
+
+## Estrutura
+
+```
+skills/
+  <nome-da-skill>/
+    SKILL.md          # obrigatório: cabeçalho (name, description) + instruções
+    scripts/          # opcional: scripts que a skill executa
+    references/       # opcional: documentação carregada sob demanda
+    assets/           # opcional: modelos, imagens, arquivos de apoio
+```
+
+Cada skill fica em uma pasta própria dentro de `skills/`. O nome da pasta deve ser igual ao campo `name` do `SKILL.md`.
+
+## Formato do SKILL.md
+
+```markdown
+---
+name: nome-da-skill
+description: O que a skill faz e quando o Claude deve usá-la.
+---
+
+# Nome da skill
+
+Instruções para o Claude.
+```
+
+A `description` é o que o Claude lê para decidir se aciona a skill. Escreva o que ela faz **e** em que situações usar.
+
+## Instalação
+
+### Claude Code (todas as skills, no usuário)
+
+```bash
+git clone https://github.com/AndreWaller/claude-skills.git ~/claude-skills
+mkdir -p ~/.claude/skills
+cp -r ~/claude-skills/skills/* ~/.claude/skills/
+```
+
+Para manter sincronizado em vez de copiar, crie links simbólicos:
+
+```bash
+for d in ~/claude-skills/skills/*/; do ln -sfn "$d" ~/.claude/skills/"$(basename "$d")"; done
+```
+
+### Claude Code (só em um projeto)
+
+Copie a pasta da skill para `.claude/skills/` na raiz do projeto.
+
+### claude.ai
+
+Compacte a pasta da skill em `.zip` e envie em Configurações → Capabilities → Skills.
+
+## Adicionar uma skill
+
+1. Crie `skills/<nome>/SKILL.md` seguindo o formato acima.
+2. Commit e push.
+3. Rode novamente a instalação (ou use os links simbólicos).
+
+`skills/exemplo/` serve de modelo e pode ser apagada.
