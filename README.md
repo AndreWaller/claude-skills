@@ -48,12 +48,15 @@ Isso vale só para o Claude Code. No chat do claude.ai as skills ainda precisam 
 | [writing-skills](skills/writing-skills/SKILL.md) | idem | 7.0.2 | MIT |
 | [diagnosing-superpowers](skills/diagnosing-superpowers/SKILL.md) | idem | 7.0.2 | MIT |
 | [frontend-slides](skills/frontend-slides/SKILL.md) | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides), commit `9906a34` | 2.1.0 | MIT |
+| [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), commit `21d0145` | 2.15.0 | MIT |
 
 As skills `founder-*` formam um pacote: cada uma lê o que as outras gravam em `founder/` no projeto, e `founder-plan` e `founder-pricing` chamam scripts das pastas irmãs (`../founder-cfo/`). Mantenha as onze juntas. Os scripts Python usam só a biblioteca padrão (Python 3.8+). Os testes do repositório de origem não foram copiados.
 
 As quinze skills do superpowers também formam um pacote: citam umas às outras como `superpowers:<nome>` e chamam scripts das pastas irmãs (`executing-plans` usa `../subagent-driven-development/scripts/`). Aqui elas ficam no plugin `skills`, então o nome real é `skills:<nome>`. O plugin original injeta `using-superpowers` em toda sessão por um hook de SessionStart; esse hook não foi copiado, então a skill só entra quando o Claude a escolhe pela descrição. O companheiro visual do `brainstorming` precisa de Node e, a menos que `SUPERPOWERS_DISABLE_TELEMETRY` esteja definido, carrega um logo de `primeradiant.com` no navegador. Os testes, hooks e manifestos de plugin da origem não foram copiados.
 
 O `frontend-slides` gera apresentações em HTML. Na fase de compartilhamento, se o usuário aceitar, o `scripts/deploy.sh` instala a CLI da Vercel e publica o deck numa URL pública de produção; o `scripts/export-pdf.sh` baixa Playwright e Chromium para gerar PDF. Os decks carregam fontes do Google Fonts, Fontshare, jsDelivr ou chinese-fonts-cdn.deno.dev. O pacote de templates em `bold-template-pack/` vem de outro repositório da mesma autora (zarazhangrui/beautiful-html-templates) e não traz licença própria; está coberto pela licença MIT do repositório de origem. Os manifestos de plugin e de marketplace da origem não foram copiados.
+
+A `ui-ux-pro-max` consulta uma base local em CSV com `scripts/search.py` (Python 3, só biblioteca padrão, sem acesso à rede). Com `--persist` ela grava `design-system/<projeto>/` no diretório indicado; o `preview.html` gerado carrega fontes do Google Fonts. O plugin de origem traz mais seis skills de outro autor (claudekit): `design`, `design-system`, `ui-styling`, `brand`, `banner-design` e `slides`. Elas não foram copiadas, porque têm nomes genéricos, se sobrepõem a `frontend-slides` e `founder-brand` e a `design` depende de chaves de API de geração de imagem. Os testes, o `validate_data.py`, o CLI e os manifestos da origem também não foram copiados.
 
 Skills de terceiros são cópias fixas: não atualizam sozinhas. Para atualizar, copie de novo o `SKILL.md` do repositório de origem e ajuste a linha acima.
 
