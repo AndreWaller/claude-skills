@@ -32,8 +32,28 @@ Isso vale só para o Claude Code. No chat do claude.ai as skills ainda precisam 
 | [founder-ops](skills/founder-ops/SKILL.md) | idem | 1.0.0 | MIT |
 | [founder-launch](skills/founder-launch/SKILL.md) | idem | 1.0.0 | MIT |
 | [founder-plan](skills/founder-plan/SKILL.md) | idem | 1.0.0 | MIT |
+| [using-superpowers](skills/using-superpowers/SKILL.md) | [obra/superpowers](https://github.com/obra/superpowers), commit `22f0b46` | 7.0.2 | MIT |
+| [brainstorming](skills/brainstorming/SKILL.md) | idem | 7.0.2 | MIT |
+| [writing-plans](skills/writing-plans/SKILL.md) | idem | 7.0.2 | MIT |
+| [executing-plans](skills/executing-plans/SKILL.md) | idem | 7.0.2 | MIT |
+| [subagent-driven-development](skills/subagent-driven-development/SKILL.md) | idem | 7.0.2 | MIT |
+| [dispatching-parallel-agents](skills/dispatching-parallel-agents/SKILL.md) | idem | 7.0.2 | MIT |
+| [test-driven-development](skills/test-driven-development/SKILL.md) | idem | 7.0.2 | MIT |
+| [systematic-debugging](skills/systematic-debugging/SKILL.md) | idem | 7.0.2 | MIT |
+| [verification-before-completion](skills/verification-before-completion/SKILL.md) | idem | 7.0.2 | MIT |
+| [requesting-code-review](skills/requesting-code-review/SKILL.md) | idem | 7.0.2 | MIT |
+| [receiving-code-review](skills/receiving-code-review/SKILL.md) | idem | 7.0.2 | MIT |
+| [using-git-worktrees](skills/using-git-worktrees/SKILL.md) | idem | 7.0.2 | MIT |
+| [finishing-a-development-branch](skills/finishing-a-development-branch/SKILL.md) | idem | 7.0.2 | MIT |
+| [writing-skills](skills/writing-skills/SKILL.md) | idem | 7.0.2 | MIT |
+| [diagnosing-superpowers](skills/diagnosing-superpowers/SKILL.md) | idem | 7.0.2 | MIT |
+| [frontend-slides](skills/frontend-slides/SKILL.md) | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides), commit `9906a34` | 2.1.0 | MIT |
 
 As skills `founder-*` formam um pacote: cada uma lê o que as outras gravam em `founder/` no projeto, e `founder-plan` e `founder-pricing` chamam scripts das pastas irmãs (`../founder-cfo/`). Mantenha as onze juntas. Os scripts Python usam só a biblioteca padrão (Python 3.8+). Os testes do repositório de origem não foram copiados.
+
+As quinze skills do superpowers também formam um pacote: citam umas às outras como `superpowers:<nome>` e chamam scripts das pastas irmãs (`executing-plans` usa `../subagent-driven-development/scripts/`). Aqui elas ficam no plugin `skills`, então o nome real é `skills:<nome>`. O plugin original injeta `using-superpowers` em toda sessão por um hook de SessionStart; esse hook não foi copiado, então a skill só entra quando o Claude a escolhe pela descrição. O companheiro visual do `brainstorming` precisa de Node e, a menos que `SUPERPOWERS_DISABLE_TELEMETRY` esteja definido, carrega um logo de `primeradiant.com` no navegador. Os testes, hooks e manifestos de plugin da origem não foram copiados.
+
+O `frontend-slides` gera apresentações em HTML. Na fase de compartilhamento, se o usuário aceitar, o `scripts/deploy.sh` instala a CLI da Vercel e publica o deck numa URL pública de produção; o `scripts/export-pdf.sh` baixa Playwright e Chromium para gerar PDF. Os decks carregam fontes do Google Fonts, Fontshare, jsDelivr ou chinese-fonts-cdn.deno.dev. O pacote de templates em `bold-template-pack/` vem de outro repositório da mesma autora (zarazhangrui/beautiful-html-templates) e não traz licença própria; está coberto pela licença MIT do repositório de origem. Os manifestos de plugin e de marketplace da origem não foram copiados.
 
 Skills de terceiros são cópias fixas: não atualizam sozinhas. Para atualizar, copie de novo o `SKILL.md` do repositório de origem e ajuste a linha acima.
 
